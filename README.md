@@ -2,7 +2,7 @@
 
 ### HackerOne Reports
 
---------
+---
 
 ### Hardcoded credentials
 
@@ -10,11 +10,12 @@
 
 [https://hackerone.com/reports/351555](https://hackerone.com/reports/351555)
 
---------
+---
 
 ### WebView
 
 #### Android security checklist: WebView
+
 [https://blog.oversecured.com/Android-security-checklist-webview/](https://blog.oversecured.com/Android-security-checklist-webview/)
 
 ### Insecure deeplinks
@@ -24,7 +25,14 @@
 [https://hackerone.com/reports/2553411](https://hackerone.com/reports/2553411)
 
 #### Account Takeover Via DeepLink
+
 [https://hackerone.com/reports/855618](https://hackerone.com/reports/855618)
+
+#### 1 click account takeover via deeplink
+
+[https://hackerone.com/reports/1667998](https://hackerone.com/reports/1667998)
+
+- Writeup [https://fluidattacks.com/blog/account-takeover-kayak](https://fluidattacks.com/blog/account-takeover-kayak)
 
 #### Sensitive information disclosure
 
@@ -44,14 +52,15 @@
 
 [https://blog.oversecured.com/Oversecured-detects-dangerous-vulnerabilities-in-the-TikTok-Android-app/](https://blog.oversecured.com/Oversecured-detects-dangerous-vulnerabilities-in-the-TikTok-Android-app/) - Oversecured detects dangerous vulnerabilities in the TikTok Android app
 
---------
+---
 
 ### Memory corruption
 
 #### Exploiting memory corruption vulnerabilities on Android
+
 [https://blog.oversecured.com/Exploiting-memory-corruption-vulnerabilities-on-Android/](https://blog.oversecured.com/Exploiting-memory-corruption-vulnerabilities-on-Android/) - Exploiting memory corruption vulnerabilities on Android + an example of such vulnerability in PayPal apps
 
---------
+---
 
 ### Cryptography
 
@@ -59,7 +68,7 @@
 
 [https://blog.oversecured.com/Use-cryptography-in-mobile-apps-the-right-way/](https://blog.oversecured.com/Use-cryptography-in-mobile-apps-the-right-way/)
 
---------
+---
 
 ### SQL Injection
 
@@ -67,7 +76,7 @@
 
 [https://hackerone.com/reports/291764](https://hackerone.com/reports/291764)
 
---------
+---
 
 ### Session theft
 
@@ -75,7 +84,7 @@
 
 [https://hackerone.com/reports/328486](https://hackerone.com/reports/328486)
 
---------
+---
 
 ### Steal files
 
@@ -107,7 +116,7 @@
 
 [https://hackerone.com/reports/57918](https://hackerone.com/reports/57918)
 
---------
+---
 
 ### Bypasses
 
@@ -135,7 +144,7 @@
 
 [https://hackerone.com/reports/637194](https://hackerone.com/reports/637194)
 
---------
+---
 
 ### XSS
 
@@ -163,7 +172,7 @@
 
 [https://hackerone.com/reports/87835](https://hackerone.com/reports/87835)
 
---------
+---
 
 ### Privilege Escalation
 
@@ -203,7 +212,7 @@
 
 [https://hackerone.com/reports/54631](https://hackerone.com/reports/54631)
 
---------
+---
 
 ### CSRF
 
@@ -232,13 +241,15 @@
 [https://hackerone.com/reports/289000](https://hackerone.com/reports/289000)
 
 #### View every network request response's information
+
 [https://hackerone.com/reports/56002](https://hackerone.com/reports/56002)
 
---------
+---
 
 ## Practice Apps
 
 #### Oversecured Vulnerable Android App
+
 [A vulnerable app showing modern security bugs in Android apps](https://github.com/oversecured/ovaa)
 
 #### Damn Vulnerable Mobile App
@@ -270,12 +281,15 @@
 [Damn Insecure and vulnerable App for Android](https://github.com/payatu/diva-android)
 
 #### OWASP-GoatDroid-Project
+
 [OWASP GoatDroid is a fully functional and self-contained training environment for educating developers and testers on Android security](https://github.com/jackMannino/OWASP-GoatDroid-Project)
 
 #### Sieve mwrlabs
+
 [Sieve is a small Password Manager app created to showcase some of the common vulnerabilities found in Android applications.](https://github.com/mwrlabs/drozer/releases/download/2.3.4/sieve.apk)
 
 ## Tools
+
 [Android - PentestBook](https://github.com/six2dez/pentest-book/blob/master/mobile/android.md)
 
 [Awesome-Android-Security](https://github.com/saeidshirazi/awesome-android-security)
@@ -306,6 +320,6 @@
 
 [Evernote: Universal-XSS, theft of all cookies from all sites, and more](https://blog.oversecured.com/Evernote-Universal-XSS-theft-of-all-cookies-from-all-sites-and-more/)
 
-[Android: Gaining access to arbitrary* Content Providers](https://blog.oversecured.com/Gaining-access-to-arbitrary-Content-Providers/)
+[Android: Gaining access to arbitrary\* Content Providers](https://blog.oversecured.com/Gaining-access-to-arbitrary-Content-Providers/)
 
-[Mobile Security Roadmap](https://www.8ksec.io/roadmaps/mobile-security/)
+[8ksec Mobile Security Roadmap](https://www.8ksec.io/roadmaps/mobile-security/)
