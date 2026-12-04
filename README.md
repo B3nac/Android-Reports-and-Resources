@@ -34,6 +34,12 @@
 
 - Writeup [https://fluidattacks.com/blog/account-takeover-kayak](https://fluidattacks.com/blog/account-takeover-kayak)
 
+#### Session Cookie Leakage via Static Header Field in WebViewerFragment
+
+[https://hackerone.com/reports/3475626](https://hackerone.com/reports/3475626)
+
+- Writeup [https://dphoeniixx.medium.com/normal-usage-of-linkedin-leaks-your-secrets-74aa968850fd](https://dphoeniixx.medium.com/normal-usage-of-linkedin-leaks-your-secrets-74aa968850fd)
+
 #### Sensitive information disclosure
 
 [https://hackerone.com/reports/401793](https://hackerone.com/reports/401793)
