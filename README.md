@@ -52,6 +52,10 @@
 
 [https://blog.oversecured.com/Oversecured-detects-dangerous-vulnerabilities-in-the-TikTok-Android-app/](https://blog.oversecured.com/Oversecured-detects-dangerous-vulnerabilities-in-the-TikTok-Android-app/) - Oversecured detects dangerous vulnerabilities in the TikTok Android app
 
+#### 2 click Remote Code execution in Evernote Android
+
+[https://hackerone.com/reports/1377748](https://hackerone.com/reports/1377748)
+
 ---
 
 ### Memory corruption
