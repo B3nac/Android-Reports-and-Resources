@@ -307,3 +307,5 @@
 [Evernote: Universal-XSS, theft of all cookies from all sites, and more](https://blog.oversecured.com/Evernote-Universal-XSS-theft-of-all-cookies-from-all-sites-and-more/)
 
 [Android: Gaining access to arbitrary* Content Providers](https://blog.oversecured.com/Gaining-access-to-arbitrary-Content-Providers/)
+
+[Mobile Security Roadmap](https://www.8ksec.io/roadmaps/mobile-security/)
