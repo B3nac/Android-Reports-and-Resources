@@ -306,13 +306,17 @@
 
 [android-security-awesome](https://github.com/ashishb/android-security-awesome)
 
+[apkparser](https://github.com/avast/apkparser)
+
+[androguard](https://github.com/androguard/androguard)
+
 ## Resources
 
 [OWASP top 10 2016](https://www.owasp.org/index.php/Mobile_Top_10_2016-Top_10)
 
 [OWASP mobile testing guide](https://github.com/OWASP/owasp-mstg)
 
-[Android Reversing 101](https://www.evilsocket.net/2017/04/27/Android-Applications-Reversing-101/#.WQND0G3TTOM.reddit)
+[Android Reversing 101](https://www.evilsocket.net/2017/04/27/Android-Applications-Reversing-101/)
 
 [Android Security Guidelines](https://developer.box.com/docs/android-security-guidelines)
 
