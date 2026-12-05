@@ -337,3 +337,5 @@
 [Android: Gaining access to arbitrary\* Content Providers](https://blog.oversecured.com/Gaining-access-to-arbitrary-Content-Providers/)
 
 [8ksec Mobile Security Roadmap](https://www.8ksec.io/roadmaps/mobile-security/)
+
+[Reverse Engineering a Flutter Mobile App: A Complete Security Research Methodology](https://www.iqcrafter.com/blog/flutter-app-reverse-engineering-security-research)
